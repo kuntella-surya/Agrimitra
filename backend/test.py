@@ -212,7 +212,7 @@ def main():
 
     today = datetime.today()
 
-    for i in range(7):
+    for i in range(30):
 
         date_str = (
             today - timedelta(days=i)

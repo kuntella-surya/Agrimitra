@@ -5,7 +5,7 @@ from cleaner import clean_text
 from chunker import chunk_documents
 from embeddings import create_vector_db
 
-PDF_FOLDER = "../data"
+PDF_FOLDER = "../documents"
 
 
 def load_all_pdfs():
