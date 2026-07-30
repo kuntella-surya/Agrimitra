@@ -11,7 +11,7 @@ import ErrorPage from './pages/ErrorPage.jsx'
 import Irrigation from './pages/Irrigation.jsx'
 import Contact from './pages/Contact.jsx'
 import CropSuggestion from './pages/CropSuggestion.jsx'
-import Chatbot from './pages/Chatbot.jsx'
+
 import CropsData from './pages/CropsData.jsx'
 import Connect from './pages/Connect.jsx'
 import Gallery from './pages/Gallery.jsx'
@@ -55,10 +55,6 @@ const router = createBrowserRouter([
   {
     path: '/CropSuggestion',
     element: <CropSuggestion />
-  },
-  {
-    path: '/chatbot',
-    element: <Chatbot />
   },
   {
     path: '/cropdata',
